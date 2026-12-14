@@ -1,0 +1,12 @@
+:root.theme-dark {
+  color-scheme: dark;
+  --color-bg: #000028;
+  --color-text: #f1b2ce;
+  --color-title: #db00ff;
+  --color-accent: #ff0070;
+  --color-heading: #ff0070;
+  --color-decoration: #ff0070;
+  --color-decoration-hover: rgb(255 0 112 / .4);
+  --color-decor-text: #000028;
+  --cover: url('../images/cover-image-dark.png');
+}
